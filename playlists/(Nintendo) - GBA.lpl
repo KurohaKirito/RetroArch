@@ -78,6 +78,14 @@
       "core_name": "Nintendo - Game Boy Advance (VBA Next)",
       "crc32": "00000000|crc",
       "db_name": "(Nintendo) - GBA.lpl"
+    },
+    {
+      "path": "roms\\GBA\\与你共赴战场.gba",
+      "label": "与你共赴战场",
+      "core_path": "cores\\vba_next_libretro.dll",
+      "core_name": "Nintendo - Game Boy Advance (VBA Next)",
+      "crc32": "00000000|crc",
+      "db_name": "(Nintendo) - GBA.lpl"
     }
   ]
 }
